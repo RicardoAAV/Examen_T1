@@ -4,10 +4,22 @@ class Program
 {
     static void Main()
     {
-        Console.WriteLine("===== CAJERO =====");
-        Console.WriteLine("1. Consultar saldo");
-        Console.WriteLine("2. Depositar dinero");
-        Console.WriteLine("3. Retirar dinero");
-        Console.WriteLine("4. Salir");
+        int opcion = 0;// variable 
+        for (;;)// hacer que el porgrama se quede en espera hasta que se ejecute una seleccion
+        {
+            Console.WriteLine("===== CAJERO =====");
+            Console.WriteLine("1. Consultar saldo");
+            Console.WriteLine("2. Depositar dinero");
+            Console.WriteLine("3. Retirar dinero");
+            Console.WriteLine("4. Salir");   
+
+            opcion = Convert.ToInt32(Console.ReadLine());
+
+            if (opcion == 4)
+            {
+                Console.WriteLine("Saliendo ....");
+                break;
+            }
+        }
     }
 }
