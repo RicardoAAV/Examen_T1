@@ -29,7 +29,7 @@ class Program
             }
             else if (opcion == 3)
             {
-                doueble r = Convert.ToDouble(Console.ReadLine());
+                double r = Convert.ToDouble(Console.ReadLine());
                 if (r <= saldo) saldo -=r;// la misam logica pero se resta 
             }
 
