@@ -21,16 +21,18 @@ class Program
             {
                 Console.WriteLine("Saliendo : " + saldo);
             }
+
             else if (opcion == 2)
             {
-                Console.WriteLine("Monto : ");
                 double d = Convert.ToInt32(Console.ReadLine());
-
-                if (d > 0)// valida que sea un numero positivo 
-                {
-                    saldo += d;  // suma lo depositado         
-                }
+                if (d > 0) saldo += d;// valida que sea un numero positivo  
             }
+            else if (opcion == 3)
+            {
+                doueble r = Convert.ToDouble(Console.ReadLine());
+                if (r <= saldo) saldo -=r;// la misam logica pero se resta 
+            }
+
             else if(opcion == 4)
             {
                 break;
