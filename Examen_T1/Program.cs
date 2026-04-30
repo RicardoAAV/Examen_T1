@@ -4,7 +4,9 @@ class Program
 {
     static void Main()
     {
+        double saldo = 9999;// saldo del usuario 
         int opcion = 0;// variable 
+        
         for (;;)// hacer que el porgrama se quede en espera hasta que se ejecute una seleccion
         {
             Console.WriteLine("===== CAJERO =====");
@@ -15,9 +17,12 @@ class Program
 
             opcion = Convert.ToInt32(Console.ReadLine());
 
-            if (opcion == 4)
+            if (opcion == 1)
             {
-                Console.WriteLine("Saliendo ....");
+                Console.WriteLine("Saliendo actual; " + saldo);
+            }
+            else if (opcion == 4)
+            {
                 break;
             }
         }
