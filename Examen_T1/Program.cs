@@ -19,9 +19,19 @@ class Program
 
             if (opcion == 1)
             {
-                Console.WriteLine("Saliendo actual; " + saldo);
+                Console.WriteLine("Saliendo : " + saldo);
             }
-            else if (opcion == 4)
+            else if (opcion == 2)
+            {
+                Console.WriteLine("Monto : ");
+                double d = Convert.ToInt32(Console.ReadLine());
+
+                if (d > 0)// valida que sea un numero positivo 
+                {
+                    saldo += d;  // suma lo depositado         
+                }
+            }
+            else if(opcion == 4)
             {
                 break;
             }
